@@ -1,3 +1,11 @@
 {
-  "apps": []
+  "apps": [
+    {
+      "name": "i.Tube",
+      "download_url": "https:\/\/github.com\/yonukitube\/i.tube\/releases\/download\/v2.2.0\/i.tube.v2.2.0.apk",
+      "version": "2.2.0",
+      "package_name": "com.videoplatform",
+      "icon": "icons\/i-tube-1796130857516.png"
+    }
+  ]
 }
